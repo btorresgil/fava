@@ -8,6 +8,9 @@ exclude .pre-commit-config.yaml
 exclude .prettierignore
 prune .github
 
+# The Oasis Docker build excludes .git, so include runtime assets explicitly.
+graft src/fava/templates
+graft src/fava/help
 graft src/fava/static
 exclude src/fava/translations/babel.conf
 recursive-include src/fava/translations *.mo
